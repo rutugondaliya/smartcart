@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.sidebar {
+    height: calc(100vh - 56px);
+    width: 100%;
+    /* background-color: #ffffff; */
+    /* border-right: 1px solid #e5e7eb; */
+    overflow-y: auto;
+    
+}
+
+
+
+
+.product-area {
+  height: calc(100vh - 56px);
+  overflow-y: scroll;
+}
+
+.product-area::-webkit-scrollbar {
+  display: none;
+  overflow-y: none;
+}
+
+.img-frame {
+  object-fit: contain;
+}
+
+.h-230 {
+  display: block;
+  --line-height: 1.4em;     /* adjust based on font */
+  --visible-lines: 2;       /* how many lines to keep */
+  
+  line-height: var(--line-height);
+  max-height: calc(var(--line-height) * var(--visible-lines));
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.font-16{
+  font-size: 16px;
+}
+
+@font-face {
+  font-family: 'Roboto-Regular';
+  src: url('fonts/Roboto/Roboto-Regular.ttf');
+}
+
+.roboto{
+  font-family: 'Roboto-Regular';
+}
